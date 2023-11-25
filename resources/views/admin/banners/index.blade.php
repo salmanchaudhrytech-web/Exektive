@@ -4,8 +4,9 @@
 
     <div class="container">
         <h2>Banners</h2>
-        <a href="{{ route('banners.create') }}" class="btn btn-primary">Create Banner</a>
-
+        @if(count($banners)<1)
+            <a href="{{ route('banners.create') }}" class="btn btn-primary">Create Banner</a>
+        @endif
         @if(session('success'))
             <div class="alert alert-success mt-3">
                 {{ session('success') }}
