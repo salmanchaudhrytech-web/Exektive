@@ -13,10 +13,11 @@ class CreateContactUsTable extends Migration
      */
     public function up()
     {
-        Schema::create('contactuses', function (Blueprint $table) {
+        Schema::create('contact_us', function (Blueprint $table) {
             $table->id();
             $table->text('description');
             $table->string('image_path')->nullable(); // Assuming you store the image path
+            $table->string('banner_image_path')->nullable(); // Assuming you store the image path
             $table->timestamps();
         });
     }
